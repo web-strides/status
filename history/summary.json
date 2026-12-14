@@ -1,0 +1,38 @@
+[
+  {
+    "name": "WebStrides website",
+    "url": "https://webstrides.com",
+    "icon": "https://icons.duckduckgo.com/ip3/webstrides.com.ico",
+    "slug": "web-strides-website",
+    "status": "up",
+    "uptime": "100.00%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "100.00%",
+    "uptimeYear": "100.00%",
+    "time": 97,
+    "timeDay": 97,
+    "timeWeek": 97,
+    "timeMonth": 97,
+    "timeYear": 97,
+    "dailyMinutesDown": {}
+  },
+  {
+    "name": "FluentStrides website",
+    "url": "https://fluentstrides.com",
+    "icon": "https://icons.duckduckgo.com/ip3/fluentstrides.com.ico",
+    "slug": "fluent-strides-website",
+    "status": "up",
+    "uptime": "100.00%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "100.00%",
+    "uptimeYear": "100.00%",
+    "time": 89,
+    "timeDay": 89,
+    "timeWeek": 89,
+    "timeMonth": 89,
+    "timeYear": 89,
+    "dailyMinutesDown": {}
+  }
+]
