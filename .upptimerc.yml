@@ -1,0 +1,38 @@
+# WebStrides status page: https://github.com/web-strides/status
+# Upptime (https://upptime.js.org) checks each site every 5 minutes from
+# GitHub Actions, opens an issue when one goes down, and builds the public page.
+owner: web-strides
+repo: status
+
+sites:
+  - name: WebStrides website
+    url: https://webstrides.com
+  - name: FluentStrides website
+    url: https://fluentstrides.com
+  # Add these once the app is deployed (see the FluentStrides launch checklist).
+  # Adding them before then shows them as down and opens an issue for each.
+  # - name: FluentStrides app
+  #   url: https://app.fluentstrides.com
+  # - name: FluentStrides API
+  #   url: https://app.fluentstrides.com/health
+
+status-website:
+  # No custom domain yet: served at https://web-strides.github.io/status.
+  # For status.webstrides.com, add a CNAME record `status` -> `web-strides.github.io`,
+  # then replace the baseUrl line with:  cname: status.webstrides.com
+  baseUrl: /status
+  logoUrl: https://webstrides.com/favicon.svg
+  favicon: https://webstrides.com/favicon.svg
+  name: WebStrides Status
+  introTitle: "Is something not working?"
+  introMessage: This page shows whether WebStrides services, including FluentStrides, are up. Each one is checked every few minutes. When something goes wrong, the issue and our updates appear here.
+  navbar:
+    - title: Status
+      href: /
+    - title: WebStrides
+      href: https://webstrides.com
+    - title: FluentStrides
+      href: https://fluentstrides.com
+
+# Don't assign issues to anyone or tag people in them; the repository is public.
+assignees: []
