@@ -114,7 +114,10 @@ status-website:
     section article.down:not(.down-active):not(.graph) { border-left-color: var(--ws-line) !important; }
 
     /* Tags on the history and incident pages */
-    .tag { border-radius: 0 !important; font-weight: 500; letter-spacing: 0.08em; text-transform: uppercase; }
+    main h1 { font-weight: 500; letter-spacing: -0.01em; }
+    .tag { border-radius: 0 !important; font-size: 11px !important; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; padding: 0.3rem 0.5rem !important; }
+    /* The response-time chart is drawn in Upptime's teal: show it in off-white instead. */
+    main canvas { filter: grayscale(1) brightness(1.6); }
 
     footer { font-size: 0.8rem; color: var(--ws-muted); opacity: 1 !important; }
     footer a { text-underline-offset: 3px; text-decoration-color: var(--ws-line); }
